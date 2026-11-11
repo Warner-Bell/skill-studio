@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+
+# Amplify Gen 2 (generated at deploy time by pipeline-deploy; do not commit)
+.amplify
+amplify_outputs*
+
+# Internal requirements spec; not part of the public repo
+skill-studio-spec.md
+# --- Sanitization standard: development-process material stays local ---
+BUILD-LOG*.md
+RESUME.md
+PHASES.md
+PROJECT-BRIEF.md
+DECISIONS.md
+BUILD-STATE.md
+RUN-OF-SHOW.md
+CHANGELOG.internal*.md
+/notes
+*-log.md
+*.log
+probes/results*/
+probes/results*.json
+exit-evidence/
+deep-work/
+.kiro/specs/
